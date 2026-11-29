@@ -1,0 +1,13 @@
+Here is the user record you asked for:
+
+```json
+{
+  name: 'Ada Lovelace',
+  “active”: True,
+  "tags": ["math", "code",],
+  // primary contact
+  "email": 'ada@example.com',
+}
+```
+
+Let me know if you need anything else.

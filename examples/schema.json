@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "required": ["name", "active", "email"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "active": {"type": "boolean"},
+    "email": {"type": "string"},
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "maxItems": 10
+    }
+  }
+}

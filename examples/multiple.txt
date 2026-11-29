@@ -1,0 +1,3 @@
+A small example is {"id": 1}.
+
+The record to keep is {"id": 2, "name": "Lin"}
